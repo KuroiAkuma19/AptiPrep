@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "activeId": "default",
+  "profiles": {
+    "default": {
+      "id": "default",
+      "name": "Arnold",
+      "avatar": "🎓",
+      "goal": "Placement Prep",
+      "createdAt": 1796746017739,
+      "updatedAt": 1796749489741,
+      "att": {},
+      "attP": {},
+      "attM": {},
+      "hist": [],
+      "cfg": {
+        "n": 20,
+        "tm": 1
+      },
+      "seen": []
+    }
+  }
+}
